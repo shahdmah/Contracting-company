@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BILDPRESS | شركة مقاولات وبناء</title>
+    <meta name="description" content="شركة BILDPRESS للمقاولات: نقدم خدمات بناء وتصميم وتجديد بجودة عالية.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <a href="#" class="logo">BILDPRESS</a>
+            <ul class="nav-links">
+                <li><a href="#hero">الرئيسية</a></li>
+                <li><a href="#about">عنا</a></li>
+                <li><a href="#services">الخدمات</a></li>
+                <li><a href="#projects">المشاريع</a></li>
+                <li><a href="#contact">تواصل</a></li>
+            </ul>
+            <button class="menu-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+    
+    <section id="hero" class="hero-section">
+        <div class="hero-content">
+            <h1>نحن نصنع مساحة للحياة</h1>
+            <p>حلول بناء وتصميم مبتكرة تحقق أحلامك.</p>
+            <a href="#contact" class="cta-button">تواصل معنا</a>
+        </div>
+    </section>
+
+    <section id="about" class="about-section">
+        <div class="container about-flex">
+            <div class="about-text">
+                <h2>عن الشركة</h2>
+                <p>BILDPRESS هي شركة مقاولات رائدة بخبرة تزيد عن 21 عامًا. نقدم حلولًا متكاملة من التصميم وحتى التنفيذ، مع التزام تام بالجودة والكفاءة.</p>
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <h3>78</h3>
+                        <p>مشروع منجز</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>90</h3>
+                        <p>عميل سعيد</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>50</h3>
+                        <p>دولة مغطاة</p>
+                    </div>
+                </div>
+            </div>
+            <div class="about-image">
+                <img src="imgs/austin-distel-mpN7xjKQ_Ns-unsplash.jpg" alt="فريق العمل">
+            </div>
+        </div>
+    </section>
+    
+    <section id="services" class="services-section">
+        <div class="container">
+            <h2>خدماتنا</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <img src="imgs/home-construction-svgrepo-com.svg" alt="أيقونة بناء وتشييد">
+                    <h3>بناء وتشييد</h3>
+                    <p>حلول بناء متكاملة للمشاريع السكنية والتجارية.</p>
+                </div>
+                <div class="service-card">
+                    <img src="imgs/interior-design-svgrepo-com.svg" alt="أيقونة تخطيط مشاريع">
+                    <h3>تخطيط مشاريع</h3>
+                    <p>نخطط لجميع جوانب مشروعك بدقة واحترافية.</p>
+                </div>
+                <div class="service-card">
+                    <img src="imgs/glenov-brankovic-ZYUcxbMeaIY-unsplash.jpg" alt="أيقونة تصميم داخلي">
+                    <h3>تصميم داخلي</h3>
+                    <p>تصميمات داخلية عصرية ومريحة تناسب ذوقك.</p>
+                </div>
+                <div class="service-card">
+                    <img src="imgs/trello-svgrepo-com.svg" alt="أيقونة إدارة مشاريع">
+                    <h3>إدارة مشاريع</h3>
+                    <p>إدارة فعالة لضمان التسليم في الوقت المحدد وبالميزانية المتاحة.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects-section">
+        <div class="container">
+            <h2>أحدث المشاريع</h2>
+            <div class="projects-grid">
+                <div class="project-item">
+                    <img src="imgs/frames-for-your-heart-2d4lAQAlbDA-unsplash.jpg" alt="مشروع فيلا">
+                    <div class="project-info">
+                        <h3>فيلا كومباوند</h3>
+                        <span>12 شهرًا</span>
+                    </div>
+                </div>
+                <div class="project-item">
+                    <img src="imgs/istockphoto-1503315192-1024x1024.jpg" alt="مشروع قاعة صفراء">
+                    <div class="project-info">
+                        <h3>قاعة صفراء</h3>
+                        <span>10 أشهر</span>
+                    </div>
+                </div>
+                <div class="project-item">
+                    <img src="imgs/caroline-badran-YhXQFOyjqHY-unsplash.jpg" alt="مشروع مبنى تجديد">
+                    <div class="project-info">
+                        <h3>تجديد مبنى</h3>
+                        <span>15 شهرًا</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2>تواصل معنا</h2>
+            <form id="contact-form" action="https://formspree.io/f/mwpqynpb" method="POST">
+                <input type="text" name="name" placeholder="اسمك الكامل" required>
+                <input type="email" name="email" placeholder="بريدك الإلكتروني" required>
+                <textarea name="message" placeholder="رسالتك" required></textarea>
+                <button type="submit">أرسل الرسالة</button>
+                <div id="success-message" class="hidden">
+                    <i class="fas fa-check-circle"></i>
+                    <p>تم استلام رسالتك بنجاح، وسنتواصل معك قريبًا!</p>
+                </div>
+            </form>
+        </div>
+    </section>
+    
+    <footer class="footer-section">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">BILDPRESS</div>
+                <div class="footer-links">
+                    <a href="#">الرئيسية</a>
+                    <a href="#about">عنا</a>
+                    <a href="#services">الخدمات</a>
+                </div>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            <p class="copyright">&copy; 2025 BILDPRESS. جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
